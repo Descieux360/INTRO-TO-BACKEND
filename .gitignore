@@ -1,0 +1,40 @@
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Build output
+dist/
+build/
+coverage/
+
+src/models/user.model.js
+
+# Logs and runtime data
+logs/
+*.log
+pids/
+*.pid
+*.seed
+
+# Dependency and package manager caches
+.npm/
+.yarn/cache/
+.pnpm-store/
+
+# OS and editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Local test and temporary files
+.nyc_output/
+tmp/
+temp/
